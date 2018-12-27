@@ -20,4 +20,15 @@ Operating system is a kind of Debian packaged with some specifics configuration 
 
 # RAR File, where are u ?
 
-First thing a little bit curious, i don't have found any website where is possible to download the RAR file containing Linux image. My HW comes with the "B12C" version of the custom debian OS. 
+First thing a little bit curious, i don't have found any website where is possible to download the RAR file containing Linux image. My HW comes with the "B11" version of the custom debian OS. But, after some searches, i found that the last available version was the B13 (as i write, December 27th 2018).
+
+Fortunately, Zkeletor has helped me to get the last version ! Here we go .
+
+# RPI2XXXXX_aje_fr_B13.rar
+
+This .rar contains a dot img. To operate with the RPI2JAMMA, you need to write this image to the SDCARD. But in my case, i prefer to open the beast to see how deep the rabbit hole goes (yes i'm a poetry).
+
+# Follow me, we are going inside
+
+1/ Unrar the rar
+2/ 
