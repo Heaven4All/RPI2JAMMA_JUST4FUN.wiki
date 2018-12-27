@@ -55,9 +55,9 @@ RPI2XXXXX_aje_fr_B13.img:3965MB:file:512:512:msdos::;
 
 The linux file system is an EXT4 one. The other one is a FAT32. 
 
-* 4/ Ok, so mount it to see contents > partx -v -a RPI2XXXXX_aje_fr_B13.img (you must be root for this part :) )
+* 4/ Ok, so mount that to see contents > partx -v -a RPI2XXXXX_aje_fr_B13.img (you must be root for this part :) )
 
-and i mount both drives : 
+both drives mounted : 
 
 /dev/loop0p1 on /media/heaven4all/RPI2XXXXX type vfat (ro,nosuid,nodev,relatime,uid=1000,gid=1000,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,showexec,utf8,flush,errors=remount-ro,uhelper=udisks2)
 /dev/loop0p2 on /media/heaven4all/rootfs type ext4 (rw,nosuid,nodev,relatime,data=ordered,uhelper=udisks2)
