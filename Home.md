@@ -30,8 +30,9 @@ This .rar contains a dot img. To operate with the RPI2JAMMA, you need to write t
 
 # Follow me, we are going inside
 
-1/ Unrar the rar
-2/ we get the .img . Take a look at the disk structure > fdisk -lu RPI2XXXXX_aje_fr_B13.img
+* 1/ Unrar the rar
+
+* 2/ we get the .img . Take a look at the disk structure > fdisk -lu RPI2XXXXX_aje_fr_B13.img
 
 Disk RPI2XXXXX_aje_fr_B13.img: 3.7 GiB, 3965190144 bytes, 7744512 sectors
 Units: sectors of 1 * 512 = 512 bytes
@@ -46,7 +47,7 @@ RPI2XXXXX_aje_fr_B13.img2      98304 7744511 7646208  3.7G 83 Linux
 
 There is two partitions inside. 
 
-3/ What kind of filesystems ? > parted -m RPI2XXXXX_aje_fr_B13.img print
+* 3/ What kind of filesystems ? > parted -m RPI2XXXXX_aje_fr_B13.img print
 
 RPI2XXXXX_aje_fr_B13.img:3965MB:file:512:512:msdos::;
 1:4194kB:48.0MB:43.8MB:fat32::lba;
@@ -54,7 +55,7 @@ RPI2XXXXX_aje_fr_B13.img:3965MB:file:512:512:msdos::;
 
 The linux file system is an EXT4 one. The other one is a FAT32. 
 
-4/ Ok, so mount it to see contents > partx -v -a RPI2XXXXX_aje_fr_B13.img (you must be root for this part :) )
+* 4/ Ok, so mount it to see contents > partx -v -a RPI2XXXXX_aje_fr_B13.img (you must be root for this part :) )
 
 and i mount both drives : 
 
