@@ -30,8 +30,15 @@ This .rar contains a dot img. To operate with the RPI2JAMMA, you need to write t
 
 # Aje_fr 
 
-It seems to be the maker of RPI2JAMMA system . He owns GitHub projects ( https://github.com/ajefr ) , but nothing about the RP2JAMMA rar content . Too bad, that's really a great project ! (and based on topics talking about raspberry pi, it seems that the author has obtained help from others :/ https://github.com/raspberrypi/firmware/issues/637 ) 
+It seems to be the maker of RPI2JAMMA system . He owns GitHub projects ( https://github.com/ajefr ) , but nothing about the RP2JAMMA rar content . Too bad, that's really a great project ! (and based on topics talking about raspberry pi, it seems that the author has obtained help from others :/ https://github.com/raspberrypi/firmware/issues/637 ).
+
+But anyway, thanks to him for that ! :)
 
 Some topics on the internet seems to indicate that the project starts on 2016.
 
-There is many (c)aje_fr on files including on the config.txt  
+There is many (c)aje_fr on files including on the config.txt, that's really strange.
+
+
+# Emulator and plenty of games !
+
+Just a personal thought pulled from my experience and 30 years in the Arcade world : ## The more games you have, the less you play ^^
