@@ -96,3 +96,10 @@ We can see the "--help" output and interesting information :
 
 # What is the role of this bin ?
 
+This binary is called, for example, by one of the dot sh : amiberry.sh . 
+
+Amiberry is an Amiga emulator for Raspberry. 
+
+Command line is the following one : /opt/RPI2JAMMA/RPI2JAMMA_Change_res -game none -modeline_list /opt/RPI2JAMMA/configs/modeline.txt
+
+but modeline.txt is empty . 
