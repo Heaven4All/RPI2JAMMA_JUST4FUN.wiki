@@ -46,7 +46,9 @@ With some options/configuration in this file, you can talk with physical items o
 We will study this file beyond, but first strange thing, wifi and bluetooth are disabled. Raspberry team adds Wifi support since Raspberry 3 (3, 3+, pi Zero W have wifi capabilities), and that's very useful to transfer files (as rom games for example ^^).
 
 So, if you want to enable WIFI (and BT), just comment these two lines : 
+
 `dtoverlay=pi3-disable-wifi`
+
 `dtoverlay=pi3-disable-bt`
 
 # Ext4 partition
