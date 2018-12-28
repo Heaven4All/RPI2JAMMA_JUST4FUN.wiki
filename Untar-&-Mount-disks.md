@@ -29,5 +29,24 @@ The linux file system is an EXT4 one. The other one is a FAT32.
 
 both drives mounted : 
 
-/dev/loop0p1 on /media/heaven4all/RPI2XXXXX type vfat (ro,nosuid,nodev,relatime,uid=1000,gid=1000,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,showexec,utf8,flush,errors=remount-ro,uhelper=udisks2)
+/dev/loop0p1 on /media/heaven4all/RPI2XXXXX type vfat (ro,nosuid,nodev,relatime,uid=1000,gid=1000,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,showexec,utf8,flush,errors=remount-ro,uhelper=udisks2
+
 /dev/loop0p2 on /media/heaven4all/rootfs type ext4 (rw,nosuid,nodev,relatime,data=ordered,uhelper=udisks2)
+
+# vfat partition
+
+To simplify, you can reckon this partition as the boot one. It contains the Linux Kernel, which is able to launch all the steps to end up with a ready linux system.
+
+There are some interesting files here .
+
+* The first one is config.txt . As described here : https://www.raspberrypi.org/documentation/configuration/config-txt/ , in the Raspberry world, config.txt is a the bios . As Raspberry doesn't have a physical chip to provide the Basic Input Output System (that's b.i.o.s means) .
+
+With some options/configuration in this file, you can talk with physical items of Rasp and, very interesting in our case, you can ask GPIO to behave in a particular way.
+
+We will study this file beyond, but first strange thing, wifi and bluetooth are disabled. Raspberry team adds Wifi support since Raspberry 3 (3, 3+, pi Zero W have wifi capabilities), and that's very useful to transfer files (as rom games for example ^^).
+
+So, if you want to enable WIFI (and BT), just comment these two lines : 
+`dtoverlay=pi3-disable-wifi`
+`dtoverlay=pi3-disable-bt`
+
+# Ext4 partition
