@@ -41,4 +41,6 @@ There is many (c)aje_fr on files including on the config.txt, that's really stra
 
 # Emulator and plenty of games !
 
-Just a personal thought pulled from my experience and 30 years in the Arcade world : ## The more games you have, the less you play ^^
+Just a personal thought pulled from my experience and 30 years in the Arcade world...
+
+... **The more games you have, the less you play** ^^
