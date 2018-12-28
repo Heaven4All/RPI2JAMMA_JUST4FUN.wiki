@@ -57,5 +57,14 @@ So, if you want to enable WIFI (and BT), just comment these two lines :
 
 This option needs to be studied : **fbcon=map:01** ^^ . If you take a look here : https://www.kernel.org/doc/Documentation/fb/fbcon.txt , you will find more information about the "framebuffer console", especially about the capability of this "console" to use a graphical mode to display everything you want with resolution under the classic 640x480 of VGA standard (perhaps a 320×224 , Neo Geo-Neo Geo !) 
 
+* And ... we will take a look on "overlays" directory which is containing dot dtbo , what is a dtbo ?
 
 # Ext4 partition
+
+This is the main linux partition with the classics "/root" , "/var/" , "/etc" and ... "/opt" .
+
+/opt/ contains two sub directories : 
+
+* vc : aka VideoCore , includes tvservice and some useful tools to change video display . vcgencmd and tvservice are used by RPI2JAMMA_Change_hdmi_timings.sh to change resolution "on the fly" 
+
+* RPI2JAMMA : contains RetroArch (a frontend for emulators), dot sh with required commands to launch emulators, pictures with an ugly panda (confirm once again that developers are not designers ^^, myself included xD ), emulators 
