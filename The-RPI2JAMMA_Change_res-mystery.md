@@ -94,5 +94,5 @@ We can see the "--help" output and interesting information :
 * (c) aje_fr (sorry ^^)
 * using crtstuff.c  <-- this file is part of libgcc with some functions like `deregister_tm_clones` (there in strings output)
 
-# CRTSTUFF.c
+# What is the role of this bin ?
 
