@@ -119,3 +119,7 @@ strings command output is the following one executed on snes9x2010_libretro.so.r
 `/media/usb/Config_RPI2XXXXX/RPI2NUC_video.txt`
 
 `RPI2XXX_Change_res`
+
+Once again, that's impossible to find the source codes of this file :/ This habit is not compliant at all with GPL Licences and, concerning snes9x2010, usage is forbidden for commercial purpose .
+
+So what this guy is doin' ?
