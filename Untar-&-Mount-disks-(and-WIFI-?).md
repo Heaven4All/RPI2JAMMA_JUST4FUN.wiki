@@ -39,7 +39,7 @@ To simplify, you can reckon this partition as the boot one. It contains the Linu
 
 There are some interesting files here .
 
-* The first one is config.txt . As described here : https://www.raspberrypi.org/documentation/configuration/config-txt/ , in the Raspberry world, config.txt is a the bios . As Raspberry doesn't have a physical chip to provide the Basic Input Output System (that's b.i.o.s means) .
+* The first one is **config.txt** . As described here : https://www.raspberrypi.org/documentation/configuration/config-txt/ , in the Raspberry world, config.txt is the bios . As Raspberry doesn't have a physical chip to provide the Basic Input Output System (that's b.i.o.s means) .
 
 With some options/configuration in this file, you can talk with physical items of Rasp and, very interesting in our case, you can ask GPIO to behave in a particular way.
 
@@ -50,5 +50,12 @@ So, if you want to enable WIFI (and BT), just comment these two lines :
 `dtoverlay=pi3-disable-wifi`
 
 `dtoverlay=pi3-disable-bt`
+
+* The second one is cmdline.txt . As described here : https://www.raspberrypi.org/documentation/configuration/cmdline-txt.md , cmdline.txt is able to send command lines during boot to the kernel ^^ . Thanks to Raspberry team, this operation allows to set the "boot behaviour", including required information to mount the real filesystem partition (the second partition, EXT4 format)
+
+`dwc_otg.lpm_enable=0 logo.nologo console= loglevel=2 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait vt.global_cursor_default=0 quiet **fbcon=map:01** splash quiet plymouth.ignore-serial-consoles`
+
+This option needs to be studied : **fbcon=map:01** ^^ . If you take a look here : https://www.kernel.org/doc/Documentation/fb/fbcon.txt , you will find more information about the "framebuffer console", especially about the capability of this "console" to use a graphical mode to display everything you want with resolution under the classic 640x480 of VGA standard (perhaps a 320×224 , Neo Geo-Neo Geo !) 
+
 
 # Ext4 partition
