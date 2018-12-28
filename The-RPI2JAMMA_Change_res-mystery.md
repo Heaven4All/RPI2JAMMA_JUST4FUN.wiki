@@ -4,3 +4,95 @@ Despite of my searches, i was not able to find the sources of RPI2JAMMA_Change_r
 
 I think it was compiled for performances purpose. But this is not really simple to understand his role if we can't access the sources.
 
+This is not necessary to disassemble or decompile the binary to get information. Well known to the world of hackers (small hackers ^^), i can use "strings" on a linux terminal. 
+
+This is part of the output : 
+
+`/lib/ld-linux-armhf.so.3`
+
+`libm.so.6`
+
+`_ITM_deregisterTMCloneTable`
+
+`__gmon_start__`
+
+`_Jv_RegisterClasses`
+
+`_ITM_registerTMCloneTable`
+
+`roundf`
+
+`libc.so.6`
+
+`......`
+
+`......`
+
+`GLIBC_2.4`
+
+`/opt/RPI2JAMMA/`
+
+`usage: %s [options]`
+
+  `where options are:`
+
+  `-game <game name as written in modeline list>`
+
+  `-modeline_list <file containing all modeline>`
+
+  `-tate_reversed_list <file containing list of reversed tate games>`
+
+  `-run15khz (to force RPI2NUC running in 15khz)`
+
+`-game`
+
+`-modeline_list`
+
+`-tate_reversed_list`
+
+`-run15khz`
+
+`/boot/config.txt`
+
+`>/dev/null`
+
+`%s %f`
+
+`(c) aje_fr`
+
+`GCC: (Raspbian 6.3.0-18+rpi1+deb9u1) 6.3.0 20170516`
+
+`aeabi`
+
+`......`
+
+`......`
+
+`RPI2JAMMA_Change_res.c`
+
+`usage`
+
+`check_strtol`
+
+`CSWTCH.23`
+
+`program_name`
+
+`crtstuff.c`
+
+`__JCR_LIST__`
+
+`deregister_tm_clones`
+
+`......`
+
+`......`
+
+We can see the "--help" output and interesting information : 
+* binary compiled on Raspbian 6.3.0
+* linked to GLIBC 2.4
+* (c) aje_fr (sorry ^^)
+* using crtstuff.c  <-- this file is part of libgcc with some functions like `deregister_tm_clones` (there in strings output)
+
+# CRTSTUFF.c
+
