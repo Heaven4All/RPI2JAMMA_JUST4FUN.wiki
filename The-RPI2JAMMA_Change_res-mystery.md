@@ -102,4 +102,6 @@ Amiberry is an Amiga emulator for Raspberry.
 
 Command line is the following one : /opt/RPI2JAMMA/RPI2JAMMA_Change_res -game none -modeline_list /opt/RPI2JAMMA/configs/modeline.txt
 
-but modeline.txt is empty . 
+but modeline.txt is empty . but -game is set to "none" , so i suppose this is normal .
+
+So . It seems that this binary is used to set a custom mode line (perhaps i'll wrote something about this, another day, another wiki page) and apply it without rebooting.
