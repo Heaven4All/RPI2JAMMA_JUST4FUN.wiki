@@ -105,3 +105,17 @@ Command line is the following one : /opt/RPI2JAMMA/RPI2JAMMA_Change_res -game no
 but modeline.txt is empty . but -game is set to "none" , so i suppose this is normal .
 
 So . It seems that this binary is used to set a custom mode line (perhaps i'll wrote something about this, another day, another wiki page) and apply it without rebooting.
+
+# Modified version of snes9x2010 ?
+
+Walking thru directories, and with my favorite hacking tool (u guessed, strings ^^) , i have found others files with a reference to this curious binary (RPI2JAMMA_Change_res).
+
+In this way, snes9x2010 has been modified and it seems that is calling RPI2JAMMA_Change_res directly (so dirty xD)
+
+strings command output is the following one executed on snes9x2010_libretro.so.rpi3 (and .rpi2) : 
+
+`/opt/RPI2JAMMA/RPI2JAMMA_Change_res`
+
+`/media/usb/Config_RPI2XXXXX/RPI2NUC_video.txt`
+
+`RPI2XXX_Change_res`
