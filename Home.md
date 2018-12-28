@@ -36,7 +36,14 @@ But anyway, thanks to him for that ! :)
 
 Some topics on the internet seems to indicate that the project starts on 2016.
 
-There is many (c)aje_fr on files including on the config.txt, that's really strange.
+There is many (c)aje_fr on files including on the config.txt. That's really strange, as (I guess) : 
+
+* aje_**fr** (what a detective i am xD) seems to be french (and 'copyright / (c)' has no legal value in France)
+* you can't "copyright" a configuration file especially if it comes from a GPL project :/
+* aje's project used many tools, program, OS (Raspbian) under MIT or GPL licence (why (c) if you take advantage of Open source projects ? :/)
+* some tools are already copyrighted (vcgencmd is Broadcom copyright)
+
+
 
 
 # Emulator and plenty of games !
