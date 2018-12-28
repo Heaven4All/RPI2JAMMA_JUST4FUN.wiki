@@ -20,10 +20,18 @@ Operating system is a kind of Debian packaged with some specifics configuration 
 
 # RAR File, where are u ?
 
-First thing a little bit curious, i don't have found any website where is possible to download the RAR file containing Linux image. My HW comes with the "B11" version of the custom debian OS. But, after some searches, i found that the last available version was the B13 (as i write, December 27th 2018).
+First thing a little bit curious, i don't have found any website where is possible to download the RAR file containing Linux image. My HW comes with the "B11" version of the custom debian OS (Seems to be Raspbian). But, after some searches, i found that the last available version was the B13 (as i write, December 27th 2018).
 
 Fortunately, Zkeletor has helped me to get the last version ! Here we go .
 
 # RPI2XXXXX_aje_fr_B13.rar
 
-This .rar contains a dot img. To operate with the RPI2JAMMA, you need to write this image to the SDCARD. But in my case, i prefer to open the beast to see how deep the rabbit hole goes (yes i'm a poetry).
+This .rar contains a dot img. To operate with the RPI2JAMMA, you need to write this image to the SDCARD. But in my case, i prefer to open the beast to see how deep the rabbit hole goes (yes i'm a poetry and a matrix' fan).
+
+# Aje_fr 
+
+It seems to be the maker of RPI2JAMMA system . He owns GitHub projects ( https://github.com/ajefr ) , but nothing about the RP2JAMMA rar content . Too bad, that's really a great project ! (and based on topics talking about raspberry pi, it seems that the author has obtained help from others :/ https://github.com/raspberrypi/firmware/issues/637 ) 
+
+Some topics on the internet seems to indicate that the project starts on 2016.
+
+There is many (c)aje_fr on files including on the config.txt  
